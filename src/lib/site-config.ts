@@ -9,16 +9,15 @@ export const siteConfig = {
   enrolmentNumber: "",
   enrolmentYear: "",
   email: "adv.archanakushwaha@gmail.com",
-  phone: "+91 87095 29408",
   instagram: "https://www.instagram.com/adv.archanakushwaha",
   chamberAddress: {
-    line1: "Rajan Niwas, Punaichak, Pump House",
-    line2: "Near Atal Path, Patna, Bihar",
+    line1: "Boring Road",
+    line2: "Patna, Bihar",
   },
   courtName: "Patna High Court",
   location: "Patna, Bihar",
   officeHours: "Consultations by prior appointment",
-  mapsQuery: "Rajan Niwas Punaichak Pump House Atal Path Patna",
+  mapsQuery: "Boring Road Patna Bihar",
 } as const;
 
 export function getAdvocateDisplayName(locale: string): string {

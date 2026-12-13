@@ -34,7 +34,6 @@ export default async function ContactPage({ params }: ContactPageProps) {
       label: t("addressLabel"),
       value: `${siteConfig.chamberAddress.line1}\n${siteConfig.chamberAddress.line2}`,
     },
-    { label: t("phoneLabel"), value: siteConfig.phone, tel: true },
     { label: t("emailLabel"), value: siteConfig.email, mail: true },
     {
       label: t("instagramLabel"),
@@ -75,14 +74,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
                     : "text-[15px] leading-relaxed text-apple-secondary"
                 }`}
               >
-                {"tel" in row && row.tel ? (
-                  <a
-                    href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}
-                    className="legal-citation text-apple-link"
-                  >
-                    {row.value}
-                  </a>
-                ) : "mail" in row && row.mail ? (
+                {"mail" in row && row.mail ? (
                   <a href={`mailto:${siteConfig.email}`} className="text-apple-link">
                     {row.value}
                   </a>
@@ -124,7 +116,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
             rel="noopener noreferrer"
             className="text-[17px] text-apple-link hover:underline"
           >
-            Open map for {siteConfig.mapsQuery}
+            {t("mapLink")}
           </a>
         </p>
       </MotionSection>

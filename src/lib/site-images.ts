@@ -6,7 +6,10 @@ export type SiteImageKey =
   | "practiceConstitutional"
   | "practiceCivil"
   | "practiceCriminal"
-  | "contactOffice";
+  | "contactOffice"
+  | "womenConversation"
+  | "womenProfessional"
+  | "womenPortrait";
 
 export const siteImages: Record<
   SiteImageKey,
@@ -51,6 +54,21 @@ export const siteImages: Record<
     src: "/images/contact-office.jpg",
     width: 1920,
     height: 1080,
+  },
+  womenConversation: {
+    src: "/images/women-conversation.jpg",
+    width: 1200,
+    height: 800,
+  },
+  womenProfessional: {
+    src: "/images/women-professional.jpg",
+    width: 1200,
+    height: 800,
+  },
+  womenPortrait: {
+    src: "/images/women-portrait.jpg",
+    width: 1200,
+    height: 800,
   },
 };
 

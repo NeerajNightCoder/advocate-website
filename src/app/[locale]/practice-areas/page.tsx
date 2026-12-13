@@ -13,9 +13,9 @@ type PracticePageProps = PageProps<"/[locale]/practice-areas">;
 
 const areaKeys = [
   "criminal",
-  "bail",
-  "constitutional",
   "civil",
+  "constitutional",
+  "bail",
   "service",
   "family",
 ] as const;

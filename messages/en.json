@@ -31,8 +31,12 @@
     "practiceIntro": "The fields of law in which the advocate practises. Each area is described in general terms to help visitors understand the subject matter—not as a promise of representation or outcome.",
     "practiceCta": "View all practice areas",
     "locationHeading": "Court and professional location",
-    "locationBody": "Rajan Niwas, Punaichak, Pump House, near Atal Path, Patna. Visitors should confirm timing before coming to the chamber.",
+    "locationBody": "Boring Road, Patna, Bihar. Visitors should confirm timing before coming to the chamber.",
     "locationCta": "Directions and contact",
+    "womenEyebrow": "Women-led practice",
+    "womenHeading": "For Women By Women",
+    "womenBody": "A woman-led chambers committed to representing women with discretion, empathy, and clear guidance — in family disputes, criminal matters, protection proceedings, and property claims.",
+    "womenCta": "Speak with the chambers",
     "contactHeading": "Professional contact",
     "contactIntro": "Factual contact details for professional correspondence. Sending an enquiry does not create a lawyer–client relationship or guarantee a response.",
     "contactCta": "Go to contact page"
@@ -112,11 +116,11 @@
     "nameLabel": "Name",
     "designationLabel": "Designation",
     "addressLabel": "Chamber address",
-    "phoneLabel": "Telephone",
     "emailLabel": "Email",
     "instagramLabel": "Instagram",
     "hoursLabel": "Availability",
     "mapHeading": "Location",
+    "mapLink": "Open in Google Maps",
     "mapNote": "Map link opens in a new tab. Confirm the published address before visiting.",
     "formNotice": "If a contact form is added later, it should state that submission does not establish representation and should not be used for urgent or confidential material without a secure process."
   },
@@ -176,7 +180,10 @@
     "practiceConstitutional": "Constitutional law books and documents on a desk",
     "practiceCivil": "Civil contract documents on a desk",
     "practiceCriminal": "Court filing documents and procedural papers",
-    "contactOffice": "Professional meeting room for chamber consultations"
+    "contactOffice": "Professional meeting room for chamber consultations",
+    "womenConversation": "Two women in conversation during a consultation",
+    "womenProfessional": "Woman legal professional standing by a window",
+    "womenPortrait": "Portrait of a smiling woman"
   },
   "footer": {
     "tagline": "Professional information · Patna High Court",

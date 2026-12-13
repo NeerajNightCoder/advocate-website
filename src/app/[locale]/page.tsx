@@ -23,9 +23,9 @@ export default async function HomePage({ params }: HomePageProps) {
   const advocateName = getAdvocateDisplayName(locale);
 
   const practicePreviewKeys = [
-    "constitutional",
-    "civil",
     "criminal",
+    "civil",
+    "constitutional",
   ] as const;
 
   const practiceCards = practicePreviewKeys.map((key) => ({
@@ -117,7 +117,48 @@ export default async function HomePage({ params }: HomePageProps) {
         </p>
       </MotionSection>
 
-      <MotionSection id="location" tone="muted" revealDelay={0.06}>
+      <MotionSection id="for-women" tone="muted" revealDelay={0.05}>
+        <div className="grid items-center gap-10 md:grid-cols-2 md:gap-14">
+          <div className="text-center md:text-left">
+            <p className="text-sm font-medium text-apple-secondary">
+              {home("womenEyebrow")}
+            </p>
+            <h2 className="mt-2 apple-headline">{home("womenHeading")}</h2>
+            <p className="mt-4 apple-body">{home("womenBody")}</p>
+            <p className="mt-8">
+              <TextLink href="/contact">{home("womenCta")}</TextLink>
+            </p>
+          </div>
+          <div className="grid grid-cols-2 gap-3">
+            <ScrollParallaxFrame className="col-span-2 aspect-[16/10] rounded-3xl bg-apple-fill ring-1 ring-black/5">
+              <SiteImage
+                imageKey="womenConversation"
+                alt={images("womenConversation")}
+                fill
+                sizes="(max-width: 768px) 100vw, 480px"
+              />
+            </ScrollParallaxFrame>
+            <div className="relative aspect-square overflow-hidden rounded-3xl bg-apple-fill ring-1 ring-black/5">
+              <SiteImage
+                imageKey="womenProfessional"
+                alt={images("womenProfessional")}
+                fill
+                sizes="(max-width: 768px) 50vw, 240px"
+              />
+            </div>
+            <div className="relative aspect-square overflow-hidden rounded-3xl bg-apple-fill ring-1 ring-black/5">
+              <SiteImage
+                imageKey="womenPortrait"
+                alt={images("womenPortrait")}
+                fill
+                sizes="(max-width: 768px) 50vw, 240px"
+              />
+            </div>
+          </div>
+        </div>
+      </MotionSection>
+
+      <MotionSection id="location" revealDelay={0.06}>
         <div className="grid items-center gap-10 md:grid-cols-2 md:gap-14">
           <div className="text-center md:text-left">
             <h2 className="apple-headline">{home("locationHeading")}</h2>
@@ -137,7 +178,7 @@ export default async function HomePage({ params }: HomePageProps) {
         </div>
       </MotionSection>
 
-      <MotionSection id="contact-preview" revealDelay={0.08}>
+      <MotionSection id="contact-preview" tone="muted" revealDelay={0.08}>
         <div className="overflow-hidden rounded-3xl bg-apple-muted ring-1 ring-black/5">
           <ScrollParallaxFrame className="aspect-[21/9] min-h-[180px] w-full md:aspect-[2.4/1]">
             <SiteImage
@@ -162,14 +203,6 @@ export default async function HomePage({ params }: HomePageProps) {
                     <a href={`mailto:${siteConfig.email}`} className="text-apple-link">
                       {siteConfig.email}
                     </a>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-xs uppercase tracking-wide text-apple-tertiary">
-                    Phone
-                  </dt>
-                  <dd className="mt-1 legal-citation text-apple-label">
-                    {siteConfig.phone}
                   </dd>
                 </div>
               </dl>
