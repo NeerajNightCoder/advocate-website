@@ -7,6 +7,7 @@
     "home": "Home",
     "profile": "Profile",
     "practiceAreas": "Practice Areas",
+    "internship": "Internship",
     "contact": "Contact",
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
@@ -77,6 +78,33 @@
         "body": "Family disputes and related proceedings, including matters concerning marriage, maintenance, and personal law, as undertaken."
       }
     }
+  },
+  "internship": {
+    "title": "Internship",
+    "intro": "The chambers invite applications from law students and recent graduates seeking practical experience in litigation before the Patna High Court, district courts, and the Supreme Court of India.",
+    "sections": [
+      {
+        "heading": "What interns do",
+        "body": "Interns assist with legal research, drafting, case preparation, and court filings. Work is assigned according to the matters currently before the chambers and the intern's level of experience."
+      },
+      {
+        "heading": "Who can apply",
+        "body": "Students in the second year or later of a five-year law course, the third year or later of a three-year course, and recent law graduates may apply. A genuine interest in litigation and close attention to detail are essential."
+      },
+      {
+        "heading": "Duration and timing",
+        "body": "Internships are usually arranged in blocks of four to eight weeks and may be full-time or part-time. Availability depends on the chambers' court schedule."
+      },
+      {
+        "heading": "What to include",
+        "body": "Send a short cover letter, your curriculum vitae, and a writing sample. Mention your college or university, current year of study, and the period for which you are available."
+      }
+    ],
+    "applyHeading": "How to apply",
+    "applyBody": "Email your application with the subject line 'Internship Application — [Your Name]'. Only shortlisted applicants will be contacted.",
+    "applyEmailSubject": "Internship Application",
+    "applyCta": "Email your application",
+    "note": "Internships are offered at the chambers' discretion and do not create employment or a lawyer–client relationship."
   },
   "contact": {
     "title": "Contact",

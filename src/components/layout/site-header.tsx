@@ -12,6 +12,7 @@ const navItems = [
   { href: "/", key: "home" as const },
   { href: "/profile", key: "profile" as const },
   { href: "/practice-areas", key: "practiceAreas" as const },
+  { href: "/internship", key: "internship" as const },
   { href: "/contact", key: "contact" as const },
 ];
 
