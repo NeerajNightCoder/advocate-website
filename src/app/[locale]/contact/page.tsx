@@ -36,6 +36,11 @@ export default async function ContactPage({ params }: ContactPageProps) {
     },
     { label: t("phoneLabel"), value: siteConfig.phone, tel: true },
     { label: t("emailLabel"), value: siteConfig.email, mail: true },
+    {
+      label: t("instagramLabel"),
+      value: siteConfig.instagram,
+      instagram: true,
+    },
     { label: t("hoursLabel"), value: siteConfig.officeHours },
   ];
 
@@ -79,6 +84,15 @@ export default async function ContactPage({ params }: ContactPageProps) {
                   </a>
                 ) : "mail" in row && row.mail ? (
                   <a href={`mailto:${siteConfig.email}`} className="text-apple-link">
+                    {row.value}
+                  </a>
+                ) : "instagram" in row && row.instagram ? (
+                  <a
+                    href={siteConfig.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="break-all text-apple-link"
+                  >
                     {row.value}
                   </a>
                 ) : (

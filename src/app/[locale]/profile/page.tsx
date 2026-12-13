@@ -41,21 +41,26 @@ export default async function ProfilePage({ params }: ProfilePageProps) {
         <ul className="mt-6 space-y-2 text-[15px] legal-citation text-apple-secondary">
           <li>{advocateName}</li>
           <li>{siteConfig.barCouncil}</li>
-          <li>
-            {t("enrolmentLabel")}: {siteConfig.enrolmentNumber} ({siteConfig.enrolmentYear})
-          </li>
+          {siteConfig.enrolmentNumber ? (
+            <li>
+              {t("enrolmentLabel")}: {siteConfig.enrolmentNumber}
+              {siteConfig.enrolmentYear ? ` (${siteConfig.enrolmentYear})` : ""}
+            </li>
+          ) : null}
           <li>{siteConfig.courtName}, {siteConfig.location}</li>
         </ul>
       </MotionSection>
 
-      <MotionSection revealDelay={0.05}>
-        <h2 className="apple-subhead">{t("educationHeading")}</h2>
-        <ul className="mt-4 list-disc space-y-2 pl-5 text-[17px] leading-relaxed text-apple-secondary">
-          {educationItems.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      </MotionSection>
+      {educationItems.length > 0 ? (
+        <MotionSection revealDelay={0.05}>
+          <h2 className="apple-subhead">{t("educationHeading")}</h2>
+          <ul className="mt-4 list-disc space-y-2 pl-5 text-[17px] leading-relaxed text-apple-secondary">
+            {educationItems.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </MotionSection>
+      ) : null}
 
       <MotionSection tone="muted" revealDelay={0.06}>
         <h2 className="apple-subhead">{t("backgroundHeading")}</h2>

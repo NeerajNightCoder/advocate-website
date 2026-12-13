@@ -64,12 +64,13 @@ export const practiceCardImageKeys: Record<
 };
 
 export const practiceAreaImageKeys: Record<
-  "constitutional" | "civil" | "criminal" | "service" | "commercial",
+  "criminal" | "bail" | "constitutional" | "civil" | "service" | "family",
   SiteImageKey
 > = {
+  criminal: "practiceCriminal",
+  bail: "practiceCriminal",
   constitutional: "practiceConstitutional",
   civil: "practiceCivil",
-  criminal: "practiceCriminal",
   service: "practiceLibrary",
-  commercial: "practiceCivil",
+  family: "practiceCivil",
 };

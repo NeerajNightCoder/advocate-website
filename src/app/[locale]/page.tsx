@@ -93,7 +93,8 @@ export default async function HomePage({ params }: HomePageProps) {
             <p className="mt-4 apple-body">{home("profileExcerpt")}</p>
             <p className="mt-4 text-sm text-apple-tertiary">
               <span className="legal-citation">
-                {siteConfig.barCouncil} · {siteConfig.enrolmentNumber}
+                {siteConfig.barCouncil}
+                {siteConfig.enrolmentNumber ? ` · ${siteConfig.enrolmentNumber}` : ""}
               </span>
             </p>
             <p className="mt-8">

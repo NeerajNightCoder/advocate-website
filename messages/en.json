@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "siteTitle": "Ananya Verma — Patna High Court",
-    "siteDescription": "Professional information for Advocate Ananya Verma: practice before the Patna High Court, areas of work, chamber address, and contact details in Patna, Bihar."
+    "siteTitle": "Archana Kushwaha — Advocate, Patna High Court",
+    "siteDescription": "Professional information for Advocate Archana Kushwaha: practice before the Patna High Court, district courts, and the Supreme Court of India, areas of work, chamber address, and contact details in Patna, Bihar."
   },
   "nav": {
     "home": "Home",
@@ -18,19 +18,19 @@
   "hero": {
     "eyebrow": "Advocate · Patna, Bihar",
     "title": "Advocate, Patna High Court",
-    "intro": "Ananya Verma practises before the Patna High Court and allied forums in Patna. This site sets out professional background, areas of legal work, and chamber contact details.",
+    "intro": "Archana Kushwaha practises before the Patna High Court, district courts, and the Supreme Court of India. This site sets out professional background, areas of legal work, and chamber contact details.",
     "profileLink": "View professional profile",
     "contactLink": "Contact information"
   },
   "home": {
     "profileHeading": "Professional profile",
-    "profileExcerpt": "Enrolled with the Bar Council of Bihar in 2018. Work includes writ petitions, civil appeals, service matters, and criminal proceedings connected with the Patna High Court.",
+    "profileExcerpt": "An advocate enrolled with the Bihar State Bar Council, practising before the Patna High Court, district courts, and the Supreme Court of India. Her work spans criminal law, bail and anticipatory bail, civil litigation, and constitutional writ petitions.",
     "profileCta": "Read full profile",
     "practiceHeading": "Areas of practice",
     "practiceIntro": "The fields of law in which the advocate practises. Each area is described in general terms to help visitors understand the subject matter—not as a promise of representation or outcome.",
     "practiceCta": "View all practice areas",
     "locationHeading": "Court and professional location",
-    "locationBody": "Chamber No. 118, Advocates' Chambers on Buddha Marg, adjacent to the Patna High Court main building. Visitors should confirm timing before coming to the chamber.",
+    "locationBody": "Rajan Niwas, Punaichak, Pump House, near Atal Path, Patna. Visitors should confirm timing before coming to the chamber.",
     "locationCta": "Directions and contact",
     "contactHeading": "Professional contact",
     "contactIntro": "Factual contact details for professional correspondence. Sending an enquiry does not create a lawyer–client relationship or guarantee a response.",
@@ -40,40 +40,41 @@
     "title": "Profile",
     "intro": "This page presents verified professional information in a factual manner. It is not promotional material.",
     "identityHeading": "Professional identity",
-    "identityBody": "Ananya Verma is an advocate enrolled with the Bar Council of Bihar and appearing in matters before the Patna High Court and courts at Patna.",
+    "identityBody": "Archana Kushwaha is an advocate enrolled with the Bihar State Bar Council, appearing in matters before the Patna High Court, district courts, and the Supreme Court of India.",
     "enrolmentLabel": "Enrolment",
     "educationHeading": "Education and qualifications",
-    "educationItems": [
-      "B.A. LL.B. (Hons.) — Chanakya National Law University, Patna, 2017",
-      "Higher Secondary — Patna Women's College, Patna, 2012"
-    ],
+    "educationItems": [],
     "backgroundHeading": "Professional background",
-    "backgroundBody": "Since enrolment in 2018, court practice has included constitutional writs under Articles 226 and 227, civil and service appeals, and bail and criminal matters listed before the Patna High Court. Earlier chamber practice with a senior advocate at Patna High Court (2017–2018) prior to independent enrolment.",
+    "backgroundBody": "Court practice includes criminal matters, bail and anticipatory bail, civil litigation, and constitutional writ petitions before the Patna High Court, district courts, and the Supreme Court of India, where she appears personally where permitted.",
     "addressHeading": "Professional address"
   },
   "practice": {
     "title": "Practice areas",
     "intro": "General descriptions of legal subjects. Listing an area indicates the advocate may handle matters of that nature; it does not constitute legal advice for your situation.",
     "areas": {
-      "constitutional": {
-        "title": "Constitutional law and writ proceedings",
-        "body": "Matters concerning fundamental rights, constitutional remedies, and writ jurisdiction under Articles 226 and 227 of the Constitution, where relevant to the practice."
-      },
-      "civil": {
-        "title": "Civil law",
-        "body": "Civil disputes such as property, contracts, injunctions, and other civil proceedings before appropriate courts and tribunals, as undertaken."
-      },
       "criminal": {
         "title": "Criminal law",
-        "body": "Criminal proceedings, bail, trial matters, and related procedural issues before competent courts, where applicable."
+        "body": "Criminal proceedings before the Patna High Court, district courts, and the Supreme Court of India, including trial matters, appeals, and related procedural applications."
+      },
+      "bail": {
+        "title": "Bail and anticipatory bail",
+        "body": "Applications for regular bail, anticipatory bail, and cancellation of bail, including matters where cancellation of an opponent's bail has been sought."
+      },
+      "constitutional": {
+        "title": "Constitutional law and writ petitions",
+        "body": "Writ petitions and constitutional remedies, including matters under Articles 226 and 227 of the Constitution before the High Court."
+      },
+      "civil": {
+        "title": "Civil litigation and property disputes",
+        "body": "Civil suits, appeals, and property disputes, including matters relating to title, possession, injunctions, and contractual claims."
       },
       "service": {
-        "title": "Service and administrative law",
-        "body": "Service disputes, disciplinary proceedings, and challenges to administrative orders, where within the advocate's practice."
+        "title": "Service matters",
+        "body": "Service disputes and challenges to administrative orders, including matters concerning employment, disciplinary action, and departmental proceedings."
       },
-      "commercial": {
-        "title": "Commercial and other matters",
-        "body": "Commercial disputes, arbitration, or other specialised fields only when accurately within the advocate's actual practice."
+      "family": {
+        "title": "Family law",
+        "body": "Family disputes and related proceedings, including matters concerning marriage, maintenance, and personal law, as undertaken."
       }
     }
   },
@@ -85,6 +86,7 @@
     "addressLabel": "Chamber address",
     "phoneLabel": "Telephone",
     "emailLabel": "Email",
+    "instagramLabel": "Instagram",
     "hoursLabel": "Availability",
     "mapHeading": "Location",
     "mapNote": "Map link opens in a new tab. Confirm the published address before visiting.",

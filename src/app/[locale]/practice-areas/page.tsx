@@ -12,11 +12,12 @@ import { practiceAreaImageKeys } from "@/lib/site-images";
 type PracticePageProps = PageProps<"/[locale]/practice-areas">;
 
 const areaKeys = [
+  "criminal",
+  "bail",
   "constitutional",
   "civil",
-  "criminal",
   "service",
-  "commercial",
+  "family",
 ] as const;
 
 const imageAltKeys: Record<
@@ -26,11 +27,12 @@ const imageAltKeys: Record<
   | "practiceCriminal"
   | "practiceLibrary"
 > = {
+  criminal: "practiceCriminal",
+  bail: "practiceCriminal",
   constitutional: "practiceConstitutional",
   civil: "practiceCivil",
-  criminal: "practiceCriminal",
   service: "practiceLibrary",
-  commercial: "practiceCivil",
+  family: "practiceCivil",
 };
 
 export async function generateMetadata({ params }: PracticePageProps) {

@@ -1,24 +1,24 @@
 /**
- * Illustrative demo content for layout and contact fields.
- * Replace with verified professional information before launch.
- * Review all fields against applicable Bar Council of India rules.
+ * Professional information for the advocate.
+ * Review all fields against applicable Bar Council of India rules before launch.
  */
 export const siteConfig = {
-  advocateName: "Ananya Verma",
-  advocateNameHi: "अनन्या वर्मा",
-  barCouncil: "Bar Council of Bihar",
-  enrolmentNumber: "BH/2847/2018",
-  enrolmentYear: "2018",
-  email: "chamber.ananya.verma@gmail.com",
-  phone: "+91 94310 24567",
+  advocateName: "Archana Kushwaha",
+  advocateNameHi: "अर्चना कुश्वाहा",
+  barCouncil: "Bihar State Bar Council",
+  enrolmentNumber: "",
+  enrolmentYear: "",
+  email: "adv.archanakushwaha@gmail.com",
+  phone: "+91 87095 29408",
+  instagram: "https://www.instagram.com/adv.archanakushwaha",
   chamberAddress: {
-    line1: "Chamber No. 118, Advocates' Chambers",
-    line2: "Buddha Marg, Near Patna High Court, Patna, Bihar 800001",
+    line1: "Rajan Niwas, Punaichak, Pump House",
+    line2: "Near Atal Path, Patna, Bihar",
   },
   courtName: "Patna High Court",
   location: "Patna, Bihar",
-  officeHours: "Monday–Friday, 10:00–17:00 (consultations by prior appointment)",
-  mapsQuery: "Advocates Chambers Buddha Marg Patna High Court",
+  officeHours: "Consultations by prior appointment",
+  mapsQuery: "Rajan Niwas Punaichak Pump House Atal Path Patna",
 } as const;
 
 export function getAdvocateDisplayName(locale: string): string {
