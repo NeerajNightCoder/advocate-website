@@ -1,6 +1,7 @@
 export type SiteImageKey =
   | "hero"
   | "profilePortrait"
+  | "profileSectionPortrait"
   | "location"
   | "practiceLibrary"
   | "practiceConstitutional"
@@ -9,19 +10,30 @@ export type SiteImageKey =
   | "contactOffice"
   | "womenConversation"
   | "womenProfessional"
-  | "womenPortrait";
+  | "womenPortrait"
+  | "forWomenIllustration"
+  | "forWomenDesk"
+  | "forWomenMatters"
+  | "contactIllustration"
+  | "contactHighCourt"
+  | "internshipIllustration";
 
 export const siteImages: Record<
   SiteImageKey,
   { src: string; width: number; height: number }
 > = {
   hero: {
-    src: "/images/hero-patna-high-court.jpg",
-    width: 1920,
-    height: 1080,
+    src: "/images/hero-patna-high-court-front.jpg",
+    width: 1600,
+    height: 932,
   },
   profilePortrait: {
-    src: "/images/profile-portrait.jpg",
+    src: "/images/profile-page-portrait.jpg",
+    width: 945,
+    height: 1205,
+  },
+  profileSectionPortrait: {
+    src: "/images/profile-home-portrait.jpg",
     width: 900,
     height: 1200,
   },
@@ -70,6 +82,36 @@ export const siteImages: Record<
     width: 1200,
     height: 800,
   },
+  forWomenIllustration: {
+    src: "/images/for-women-illustration.jpg",
+    width: 1920,
+    height: 1080,
+  },
+  forWomenDesk: {
+    src: "/images/for-women-desk.jpg",
+    width: 1200,
+    height: 900,
+  },
+  forWomenMatters: {
+    src: "/images/for-women-matters.jpg",
+    width: 1920,
+    height: 1080,
+  },
+  contactIllustration: {
+    src: "/images/contact-illustration.jpg",
+    width: 1920,
+    height: 1080,
+  },
+  contactHighCourt: {
+    src: "/images/contact-high-court.jpg",
+    width: 1200,
+    height: 1600,
+  },
+  internshipIllustration: {
+    src: "/images/internship-illustration.jpg",
+    width: 1920,
+    height: 1080,
+  },
 };
 
 export const practiceCardImageKeys: Record<
@@ -82,13 +124,18 @@ export const practiceCardImageKeys: Record<
 };
 
 export const practiceAreaImageKeys: Record<
-  "criminal" | "bail" | "constitutional" | "civil" | "service" | "family",
+  | "criminal"
+  | "vigilanceCyber"
+  | "matrimonial"
+  | "civil"
+  | "service"
+  | "constitutional",
   SiteImageKey
 > = {
   criminal: "practiceCriminal",
-  bail: "practiceCriminal",
-  constitutional: "practiceConstitutional",
+  vigilanceCyber: "practiceCriminal",
+  matrimonial: "practiceCivil",
   civil: "practiceCivil",
   service: "practiceLibrary",
-  family: "practiceCivil",
+  constitutional: "practiceConstitutional",
 };

@@ -10,6 +10,7 @@ export async function SiteFooter() {
   const links = [
     { href: "/profile" as const, label: nav("profile") },
     { href: "/practice-areas" as const, label: nav("practiceAreas") },
+    { href: "/for-women" as const, label: nav("forWomen") },
     { href: "/internship" as const, label: nav("internship") },
     { href: "/contact" as const, label: nav("contact") },
     { href: "/privacy" as const, label: t("privacy") },

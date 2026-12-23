@@ -7,6 +7,7 @@
     "home": "Home",
     "profile": "Profile",
     "practiceAreas": "Practice Areas",
+    "forWomen": "For Women",
     "internship": "Internship",
     "contact": "Contact",
     "openMenu": "Open menu",
@@ -25,7 +26,7 @@
   },
   "home": {
     "profileHeading": "Professional profile",
-    "profileExcerpt": "An advocate enrolled with the Bihar State Bar Council, practising before the Patna High Court, district courts, and the Supreme Court of India. Her work spans criminal law, bail and anticipatory bail, civil litigation, and constitutional writ petitions.",
+    "profileExcerpt": "An advocate enrolled with the Bihar State Bar Council, practising before the Patna High Court, district courts, and the Supreme Court of India. Her work spans criminal law, vigilance and cyber matters, matrimonial disputes, civil litigation, service matters, and constitutional writ petitions.",
     "profileCta": "Read full profile",
     "practiceHeading": "Areas of practice",
     "practiceIntro": "The fields of law in which the advocate practises. Each area is described in general terms to help visitors understand the subject matter—not as a promise of representation or outcome.",
@@ -35,7 +36,7 @@
     "locationCta": "Directions and contact",
     "womenEyebrow": "Women-led practice",
     "womenHeading": "For Women By Women",
-    "womenBody": "A woman-led chambers committed to representing women with discretion, empathy, and clear guidance — in family disputes, criminal matters, protection proceedings, and property claims.",
+    "womenBody": "A woman-led chambers committed to representing women with discretion, empathy, and clear guidance — in matrimonial disputes, criminal matters, protection proceedings, and property claims.",
     "womenCta": "Speak with the chambers",
     "contactHeading": "Professional contact",
     "contactIntro": "Factual contact details for professional correspondence. Sending an enquiry does not create a lawyer–client relationship or guarantee a response.",
@@ -45,12 +46,18 @@
     "title": "Profile",
     "intro": "This page presents verified professional information in a factual manner. It is not promotional material.",
     "identityHeading": "Professional identity",
-    "identityBody": "Archana Kushwaha is an advocate enrolled with the Bihar State Bar Council, appearing in matters before the Patna High Court, district courts, and the Supreme Court of India.",
+    "identityBody": "Advocate Archana Kushwaha is a practising advocate enrolled with the Bihar State Bar Council, known for incisive courtroom advocacy, meticulous preparation, and composure in complex, high-stakes litigation. Whether contesting urgent bail applications, intricate civil disputes, or constitutional challenges, she approaches every brief with strategic clarity, thorough legal research, and unwavering resolve—ensuring that every client's case is presented with maximum legal force before the court.",
+    "nameLabel": "Name",
+    "barCouncilLabel": "Bar Council Enrollment",
+    "courtBaseLabel": "Primary Court & Chamber Base",
     "enrolmentLabel": "Enrolment",
     "educationHeading": "Education and qualifications",
     "educationItems": [],
     "backgroundHeading": "Professional background",
-    "backgroundBody": "Court practice includes criminal matters, bail and anticipatory bail, civil litigation, and constitutional writ petitions before the Patna High Court, district courts, and the Supreme Court of India, where she appears personally where permitted.",
+    "backgroundBody": [
+      "Her court practice encompasses criminal matters, regular and anticipatory bail, civil litigation, and constitutional writ petitions before the Patna High Court, district courts, and the Supreme Court of India.",
+      "Leading an independent, woman-headed chamber at the Patna High Court, she also maintains a dedicated focus on safeguarding the statutory and constitutional rights of women across India. Combining sharp litigation strategy with an approachable, discreet chamber environment, she assists clients from both metropolitan cities and smaller towns in navigating matrimonial and family disputes, domestic protection proceedings, workplace rights, property and inheritance claims, and cyber or criminal complaints at every stage of legal proceedings."
+    ],
     "addressHeading": "Professional address"
   },
   "practice": {
@@ -61,13 +68,13 @@
         "title": "Criminal law",
         "body": "Criminal proceedings before the Patna High Court, district courts, and the Supreme Court of India, including trial matters, appeals, and related procedural applications."
       },
-      "bail": {
-        "title": "Bail and anticipatory bail",
-        "body": "Applications for regular bail, anticipatory bail, and cancellation of bail, including matters where cancellation of an opponent's bail has been sought."
+      "vigilanceCyber": {
+        "title": "Vigilance and cyber law",
+        "body": "Vigilance and cyber matters, including proceedings relating to corruption allegations, departmental vigilance inquiries, and cases involving cyber offences, online fraud, and related complaints."
       },
-      "constitutional": {
-        "title": "Constitutional law and writ petitions",
-        "body": "Writ petitions and constitutional remedies, including matters under Articles 226 and 227 of the Constitution before the High Court."
+      "matrimonial": {
+        "title": "Matrimonial law",
+        "body": "Matrimonial disputes and related proceedings, including matters concerning marriage, divorce, maintenance, custody, and personal law."
       },
       "civil": {
         "title": "Civil litigation and property disputes",
@@ -77,11 +84,71 @@
         "title": "Service matters",
         "body": "Service disputes and challenges to administrative orders, including matters concerning employment, disciplinary action, and departmental proceedings."
       },
-      "family": {
-        "title": "Family law",
-        "body": "Family disputes and related proceedings, including matters concerning marriage, maintenance, and personal law, as undertaken."
+      "constitutional": {
+        "title": "Constitutional law and writ petitions",
+        "body": "Writ petitions and constitutional remedies, including matters under Articles 226 and 227 of the Constitution before the High Court."
       }
     }
+  },
+  "forWomen": {
+    "title": "For Women",
+    "tagline": "For the Woman, By the Woman.",
+    "intro": "Facing a legal issue can be difficult, especially when you have to share personal, family, or workplace challenges with someone who may not fully relate to what you are going through. Led by Advocate Archana Kushwaha, our woman-led office chamber offers a dedicated, confidential space where women across India can speak openly without hesitation and connect with a legal partner they can trust.",
+    "servicesHeading": "What We Do Under This Initiative",
+    "services": [
+      {
+        "title": "Direct Woman-to-Woman Counsel",
+        "body": "Every query submitted through this page is handled directly by Advocate Archana Kushwaha and her female legal team. You can speak freely in a respectful, judgment-free environment from your very first interaction."
+      },
+      {
+        "title": "Legal Support Across India",
+        "body": "No matter which city or state you are calling from, distance will not stop you from getting help. Through online consultations and a coordinated network of advocates across courts in India, we assist and represent women nationwide."
+      },
+      {
+        "title": "Clear Guidance Before Any Legal Step",
+        "body": "You do not need to have all your documents ready or know which section of the law applies before reaching out. We listen to your situation first, explain your legal rights in simple terms, and outline the practical options available to you."
+      },
+      {
+        "title": "Complete Privacy & Safe Communication",
+        "body": "Your safety and privacy come first. You decide when and how our chamber contacts you—whether by phone call, WhatsApp, or email—so your conversation stays completely discreet."
+      }
+    ],
+    "mattersHeading": "Matters We Handle",
+    "matters": [
+      {
+        "title": "Matrimonial & Family Disputes",
+        "body": "Divorce, mutual consent separation, maintenance and alimony, child custody, and restitution of conjugal rights."
+      },
+      {
+        "title": "Domestic Violence Protection",
+        "body": "Complaints and representation under the Protection of Women from Domestic Violence Act (PWDVA), protection orders, and residence rights."
+      },
+      {
+        "title": "Workplace Rights & POSH",
+        "body": "Sexual harassment at the workplace (POSH Act), wrongful termination, maternity benefit disputes, and workplace discrimination."
+      },
+      {
+        "title": "Property & Inheritance Rights",
+        "body": "Ancestral property shares, succession rights, recovery of stridhan, and protection against unlawful dispossession."
+      },
+      {
+        "title": "Criminal & Cyber Complaints",
+        "body": "Police complaints, bail matters, quashing petitions, online harassment or abuse, and representation before criminal courts."
+      },
+      {
+        "title": "High Court Writ Petitions",
+        "body": "Constitutional remedies, police protection orders, and enforcement of fundamental rights."
+      }
+    ],
+    "reachHeading": "Reach Out Confidentially",
+    "reachBody": "Share whatever you feel comfortable sharing right now. All details sent through this form remain strictly between you and our chamber.",
+    "reachCta": "Request a Confidential Callback",
+    "reachNote": "Submitting this form does not create an immediate advocate-client relationship. Your contact details are never shared with anyone outside our chamber.",
+    "legalHeading": "Copyright & Legal Notice",
+    "legalCopyright": "© 2026 Chambers of Advocate Archana Kushwaha. All Rights Reserved.",
+    "legalTagline": "For Women — For the Woman, By the Woman.",
+    "legalOwnership": "All written content, graphics, and materials on this website belong to the Chambers of Advocate Archana Kushwaha and may not be copied or reproduced without permission.",
+    "legalDisclaimer": "Disclaimer: As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise. The information on this page is provided solely for informational purposes at the visitor's request and does not constitute legal advice or solicitation."
   },
   "internship": {
     "title": "Internship",
@@ -105,10 +172,53 @@
       }
     ],
     "applyHeading": "How to apply",
-    "applyBody": "Email your application with the subject line 'Internship Application — [Your Name]'. Only shortlisted applicants will be contacted.",
+    "applyBody": "Complete the online internship application form and upload your CV and writing sample. Alternatively, email your application with the subject line 'Internship Application — [Your Name]'. Only shortlisted applicants will be contacted.",
     "applyEmailSubject": "Internship Application",
+    "applyFormCta": "Fill internship application form",
     "applyCta": "Email your application",
     "note": "Internships are offered at the chambers' discretion and do not create employment or a lawyer–client relationship."
+  },
+  "internshipApplication": {
+    "title": "Internship application",
+    "intro": "Share your details and upload your CV and writing sample. Only shortlisted applicants will be contacted.",
+    "backLink": "Back to internship",
+    "form": {
+      "requiredHint": "Fields marked * are required.",
+      "fullName": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "cityState": "City / State (optional)",
+      "college": "College / University",
+      "courseYear": "Course and current year",
+      "courseYearPlaceholder": "e.g., 3rd year, five-year LL.B.",
+      "availabilityPeriod": "Availability period",
+      "availabilityPeriodPlaceholder": "e.g., 15 May – 30 June 2027",
+      "availabilityPreference": "Availability preference",
+      "preferencePlaceholder": "Select an option",
+      "preferenceFullTime": "Full-time",
+      "preferencePartTime": "Part-time",
+      "preferenceFlexible": "Flexible",
+      "coverLetter": "Cover letter",
+      "cvFile": "CV",
+      "cvFileHint": "Upload your curriculum vitae as a PDF, DOC, or DOCX file (max 10 MB).",
+      "writingSampleFile": "Writing sample",
+      "writingSampleFileHint": "Upload a short legal writing sample as a PDF, DOC, or DOCX file (max 10 MB).",
+      "submit": "Submit application",
+      "submitting": "Submitting...",
+      "successTitle": "Application submitted",
+      "successBody": "Thank you for your interest in the chambers' internship. Only shortlisted applicants will be contacted.",
+      "successLink": "Return to Internship",
+      "errorBanner": "We could not submit your application right now. Please try again or email your application.",
+      "errors": {
+        "required": "This field is required.",
+        "invalidEmail": "Enter a valid email address.",
+        "invalidPhone": "Enter a valid phone number.",
+        "tooLong": "This response is too long.",
+        "invalidChoice": "Choose one of the available options.",
+        "fileTypeInvalid": "Upload a PDF, DOC, or DOCX file.",
+        "fileTooLarge": "The file must be 10 MB or smaller."
+      }
+    }
   },
   "contact": {
     "title": "Contact",
@@ -173,8 +283,9 @@
     ]
   },
   "images": {
-    "hero": "Colonial high court building facade, illustrative architecture photograph",
-    "profilePortrait": "Illustrative professional portrait of an advocate in court dress",
+    "hero": "Patna High Court building, Patna, Bihar",
+    "profilePortrait": "Archana Kushwaha, advocate, in court dress",
+    "profileSectionPortrait": "Archana Kushwaha, advocate, seated in court dress",
     "location": "Patna High Court building, India postage stamp illustration",
     "practiceLibrary": "Law library shelves with legal volumes",
     "practiceConstitutional": "Constitutional law books and documents on a desk",
@@ -183,7 +294,13 @@
     "contactOffice": "Professional meeting room for chamber consultations",
     "womenConversation": "Two women in conversation during a consultation",
     "womenProfessional": "Woman legal professional standing by a window",
-    "womenPortrait": "Portrait of a smiling woman"
+    "womenPortrait": "Portrait of a smiling woman",
+    "forWomenIllustration": "Illustration of a woman advocate and a woman in conversation beside a balance scale",
+    "forWomenDesk": "Law books, pen, and white advocate's band on a wooden desk",
+    "forWomenMatters": "Six-panel collage of matrimonial, cyber, legal, property, digital evidence, and court imagery",
+    "contactIllustration": "Line illustration of an advocate in consultation with a client across a desk",
+    "contactHighCourt": "Patna High Court building viewed across its lawn and garden",
+    "internshipIllustration": "Line illustration of an advocate working with law interns around a desk"
   },
   "footer": {
     "tagline": "Professional information · Patna High Court",

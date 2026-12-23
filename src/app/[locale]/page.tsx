@@ -82,8 +82,8 @@ export default async function HomePage({ params }: HomePageProps) {
         <div className="grid items-center gap-10 md:grid-cols-2 md:gap-14">
           <ScrollParallaxFrame className="mx-auto aspect-[3/4] w-full max-w-sm rounded-3xl bg-apple-fill shadow-sm ring-1 ring-black/5">
             <SiteImage
-              imageKey="profilePortrait"
-              alt={images("profilePortrait")}
+              imageKey="profileSectionPortrait"
+              alt={images("profileSectionPortrait")}
               fill
               sizes="(max-width: 768px) 80vw, 384px"
             />

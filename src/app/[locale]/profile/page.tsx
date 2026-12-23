@@ -19,6 +19,7 @@ export default async function ProfilePage({ params }: ProfilePageProps) {
   const t = await getTranslations("profile");
   const images = await getTranslations("images");
   const educationItems = t.raw("educationItems") as string[];
+  const backgroundParagraphs = t.raw("backgroundBody") as string[];
   const advocateName = getAdvocateDisplayName(locale);
 
   return (
@@ -39,15 +40,21 @@ export default async function ProfilePage({ params }: ProfilePageProps) {
         <h2 className="apple-subhead">{t("identityHeading")}</h2>
         <p className="mt-4 max-w-3xl apple-body">{t("identityBody")}</p>
         <ul className="mt-6 space-y-2 text-[15px] legal-citation text-apple-secondary">
-          <li>{advocateName}</li>
-          <li>{siteConfig.barCouncil}</li>
+          <li>
+            {t("nameLabel")}: {advocateName}
+          </li>
+          <li>
+            {t("barCouncilLabel")}: {siteConfig.barCouncil}
+          </li>
           {siteConfig.enrolmentNumber ? (
             <li>
               {t("enrolmentLabel")}: {siteConfig.enrolmentNumber}
               {siteConfig.enrolmentYear ? ` (${siteConfig.enrolmentYear})` : ""}
             </li>
           ) : null}
-          <li>{siteConfig.courtName}, {siteConfig.location}</li>
+          <li>
+            {t("courtBaseLabel")}: {siteConfig.courtName}, {siteConfig.location}
+          </li>
         </ul>
       </MotionSection>
 
@@ -64,7 +71,11 @@ export default async function ProfilePage({ params }: ProfilePageProps) {
 
       <MotionSection tone="muted" revealDelay={0.06}>
         <h2 className="apple-subhead">{t("backgroundHeading")}</h2>
-        <p className="mt-4 max-w-3xl apple-body">{t("backgroundBody")}</p>
+        {backgroundParagraphs.map((paragraph) => (
+          <p key={paragraph} className="mt-4 max-w-3xl apple-body">
+            {paragraph}
+          </p>
+        ))}
       </MotionSection>
 
       <MotionSection revealDelay={0.08}>

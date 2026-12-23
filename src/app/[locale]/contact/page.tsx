@@ -49,8 +49,8 @@ export default async function ContactPage({ params }: ContactPageProps) {
         <MotionPageHeader title={t("title")} intro={t("intro")} centered />
         <ScrollParallaxFrame className="mx-auto mt-10 aspect-[16/9] max-w-4xl rounded-3xl bg-apple-muted ring-1 ring-black/5">
           <SiteImage
-            imageKey="contactOffice"
-            alt={images("contactOffice")}
+            imageKey="contactIllustration"
+            alt={images("contactIllustration")}
             fill
             sizes="(max-width: 896px) 100vw, 896px"
           />
@@ -97,28 +97,32 @@ export default async function ContactPage({ params }: ContactPageProps) {
       </MotionSection>
 
       <MotionSection revealDelay={0.05}>
-        <ScrollParallaxFrame className="mb-10 aspect-[16/9] max-w-2xl rounded-3xl bg-apple-muted ring-1 ring-black/5">
-          <SiteImage
-            imageKey="location"
-            alt={images("location")}
-            fill
-            sizes="672px"
-          />
-        </ScrollParallaxFrame>
-        <h2 className="apple-subhead text-center">{t("mapHeading")}</h2>
-        <p className="mx-auto mt-3 max-w-2xl text-center text-[15px] text-apple-secondary">
-          {t("mapNote")}
-        </p>
-        <p className="mt-8 text-center">
-          <a
-            href={mapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[17px] text-apple-link hover:underline"
-          >
-            {t("mapLink")}
-          </a>
-        </p>
+        <div className="grid items-center gap-10 md:grid-cols-2 md:gap-14">
+          <ScrollParallaxFrame className="mx-auto aspect-square w-full max-w-md rounded-3xl bg-apple-muted ring-1 ring-black/5">
+            <SiteImage
+              imageKey="contactHighCourt"
+              alt={images("contactHighCourt")}
+              fill
+              sizes="(max-width: 768px) 100vw, 448px"
+            />
+          </ScrollParallaxFrame>
+          <div className="text-center md:text-left">
+            <h2 className="apple-subhead">{t("mapHeading")}</h2>
+            <p className="mt-3 max-w-2xl text-[15px] text-apple-secondary">
+              {t("mapNote")}
+            </p>
+            <p className="mt-8">
+              <a
+                href={mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[17px] text-apple-link hover:underline"
+              >
+                {t("mapLink")}
+              </a>
+            </p>
+          </div>
+        </div>
       </MotionSection>
 
       <MotionSection tone="muted" revealDelay={0.08}>

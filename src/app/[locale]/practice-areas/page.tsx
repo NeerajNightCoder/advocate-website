@@ -13,11 +13,11 @@ type PracticePageProps = PageProps<"/[locale]/practice-areas">;
 
 const areaKeys = [
   "criminal",
+  "vigilanceCyber",
+  "matrimonial",
   "civil",
-  "constitutional",
-  "bail",
   "service",
-  "family",
+  "constitutional",
 ] as const;
 
 const imageAltKeys: Record<
@@ -28,11 +28,11 @@ const imageAltKeys: Record<
   | "practiceLibrary"
 > = {
   criminal: "practiceCriminal",
-  bail: "practiceCriminal",
-  constitutional: "practiceConstitutional",
+  vigilanceCyber: "practiceCriminal",
+  matrimonial: "practiceCivil",
   civil: "practiceCivil",
   service: "practiceLibrary",
-  family: "practiceCivil",
+  constitutional: "practiceConstitutional",
 };
 
 export async function generateMetadata({ params }: PracticePageProps) {
