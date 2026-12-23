@@ -4,6 +4,7 @@ import {
   MotionSection,
 } from "@/components/motion/motion-section";
 import { ScrollParallaxFrame } from "@/components/motion/scroll-parallax-frame";
+import { ButtonLink } from "@/components/ui/button-link";
 import { SiteImage } from "@/components/ui/site-image";
 import { Section } from "@/components/ui/section";
 import { siteConfig } from "@/lib/site-config";
@@ -35,37 +36,14 @@ export default async function InternshipPage({ params }: InternshipPageProps) {
         <MotionPageHeader title={t("title")} intro={t("intro")} centered />
         <ScrollParallaxFrame className="mx-auto mt-10 aspect-[21/9] max-w-4xl rounded-3xl bg-apple-muted ring-1 ring-black/5">
           <SiteImage
-            imageKey="practiceLibrary"
-            alt={images("practiceLibrary")}
+            imageKey="internshipIllustration"
+            alt={images("internshipIllustration")}
             fill
             sizes="(max-width: 896px) 100vw, 896px"
           />
         </ScrollParallaxFrame>
       </Section>
 
-      <MotionSection tone="default">
-        <div className="grid gap-4 sm:grid-cols-3">
-          {(
-            [
-              { imageKey: "contactOffice", altKey: "contactOffice" },
-              { imageKey: "practiceCriminal", altKey: "practiceCriminal" },
-              { imageKey: "practiceCivil", altKey: "practiceCivil" },
-            ] as const
-          ).map((item) => (
-            <div
-              key={item.imageKey}
-              className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-apple-muted ring-1 ring-black/5"
-            >
-              <SiteImage
-                imageKey={item.imageKey}
-                alt={images(item.altKey)}
-                fill
-                sizes="(max-width: 640px) 100vw, 320px"
-              />
-            </div>
-          ))}
-        </div>
-      </MotionSection>
       {sections.map((section, index) => (
         <MotionSection
           key={section.heading}
@@ -82,11 +60,12 @@ export default async function InternshipPage({ params }: InternshipPageProps) {
       >
         <h2 className="apple-subhead">{t("applyHeading")}</h2>
         <p className="mt-4 max-w-3xl apple-body">{t("applyBody")}</p>
-        <p className="mt-8">
+        <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+          <ButtonLink href="/internship/apply">{t("applyFormCta")}</ButtonLink>
           <a href={mailto} className="text-[17px] text-apple-link hover:underline">
             {t("applyCta")}
           </a>
-        </p>
+        </div>
       </MotionSection>
       <Section className="pb-16">
         <p className="max-w-3xl text-[13px] leading-relaxed text-apple-tertiary">
