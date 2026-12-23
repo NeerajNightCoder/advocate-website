@@ -1,13 +1,19 @@
 import { redirect } from "next/navigation";
 import {
   createSupabaseAuthServerClient,
+  hasSupabaseConfig,
   isAdminUser,
 } from "@/lib/supabase/auth-server";
+import { AdminConfigError } from "../config-error";
 import { AdminLoginForm } from "./login-form";
 
 export const instant = false;
 
 export default async function AdminLoginPage() {
+  if (!hasSupabaseConfig()) {
+    return <AdminConfigError />;
+  }
+
   const supabase = await createSupabaseAuthServerClient();
   const {
     data: { user },

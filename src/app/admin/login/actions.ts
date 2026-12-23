@@ -1,7 +1,11 @@
 "use server";
 
 import { redirect } from "next/navigation";
-import { createSupabaseAuthServerClient, isAdminUser } from "@/lib/supabase/auth-server";
+import {
+  createSupabaseAuthServerClient,
+  hasSupabaseConfig,
+  isAdminUser,
+} from "@/lib/supabase/auth-server";
 import type { AdminLoginState } from "./state";
 
 export async function signInAdmin(
@@ -13,6 +17,10 @@ export async function signInAdmin(
 
   if (!email || !password) {
     return { error: "required" };
+  }
+
+  if (!hasSupabaseConfig()) {
+    return { error: "invalid" };
   }
 
   const supabase = await createSupabaseAuthServerClient();
