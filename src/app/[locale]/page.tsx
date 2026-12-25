@@ -58,11 +58,19 @@ export default async function HomePage({ params }: HomePageProps) {
               </div>
             </div>
           }
+          portrait={
+            <SiteImage
+              imageKey="profileSectionPortrait"
+              alt={images("profileSectionPortrait")}
+              priority
+              fill
+              sizes="(max-width: 768px) 80vw, 384px"
+            />
+          }
           courtImage={
             <SiteImage
               imageKey="hero"
               alt={images("hero")}
-              priority
               fill
               sizes="(max-width: 1080px) 100vw, 1080px"
             />
