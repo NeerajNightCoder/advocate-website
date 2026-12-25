@@ -58,19 +58,11 @@ export default async function HomePage({ params }: HomePageProps) {
               </div>
             </div>
           }
-          portrait={
-            <SiteImage
-              imageKey="profileSectionPortrait"
-              alt={images("profileSectionPortrait")}
-              priority
-              fill
-              sizes="(max-width: 768px) 80vw, 384px"
-            />
-          }
           courtImage={
             <SiteImage
               imageKey="hero"
               alt={images("hero")}
+              priority
               fill
               sizes="(max-width: 1080px) 100vw, 1080px"
             />
@@ -79,28 +71,18 @@ export default async function HomePage({ params }: HomePageProps) {
       </section>
 
       <MotionSection id="profile-preview" tone="muted">
-        <div className="grid items-center gap-10 md:grid-cols-2 md:gap-14">
-          <ScrollParallaxFrame className="mx-auto aspect-[3/4] w-full max-w-sm rounded-3xl bg-apple-fill shadow-sm ring-1 ring-black/5">
-            <SiteImage
-              imageKey="profileSectionPortrait"
-              alt={images("profileSectionPortrait")}
-              fill
-              sizes="(max-width: 768px) 80vw, 384px"
-            />
-          </ScrollParallaxFrame>
-          <div className="text-center md:text-left">
-            <h2 className="apple-headline">{home("profileHeading")}</h2>
-            <p className="mt-4 apple-body">{home("profileExcerpt")}</p>
-            <p className="mt-4 text-sm text-apple-tertiary">
-              <span className="legal-citation">
-                {siteConfig.barCouncil}
-                {siteConfig.enrolmentNumber ? ` · ${siteConfig.enrolmentNumber}` : ""}
-              </span>
-            </p>
-            <p className="mt-8">
-              <TextLink href="/profile">{home("profileCta")}</TextLink>
-            </p>
-          </div>
+        <div className="max-w-3xl text-center md:text-left">
+          <h2 className="apple-headline">{home("profileHeading")}</h2>
+          <p className="mt-4 apple-body">{home("profileExcerpt")}</p>
+          <p className="mt-4 text-sm text-apple-tertiary">
+            <span className="legal-citation">
+              {siteConfig.barCouncil}
+              {siteConfig.enrolmentNumber ? ` · ${siteConfig.enrolmentNumber}` : ""}
+            </span>
+          </p>
+          <p className="mt-8">
+            <TextLink href="/profile">{home("profileCta")}</TextLink>
+          </p>
         </div>
       </MotionSection>
 
