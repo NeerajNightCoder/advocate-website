@@ -5,7 +5,7 @@
 export const siteConfig = {
   advocateName: "Archana Kushwaha",
   advocateNameHi: "अर्चना कुश्वाहा",
-  barCouncil: "Bihar State Bar Council",
+  barCouncil: "Bar Council of India and Bihar State Bar Council",
   enrolmentNumber: "",
   enrolmentYear: "",
   email: "adv.archanakushwaha@gmail.com",
