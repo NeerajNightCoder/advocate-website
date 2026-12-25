@@ -207,7 +207,7 @@ export function AdminApplicationsView({
                 Cover letter
               </h3>
               <p className="mt-2 whitespace-pre-wrap text-[15px] leading-relaxed text-apple-secondary">
-                {selected.cover_letter}
+                {selected.cover_letter || "Not provided"}
               </p>
             </div>
 
@@ -216,14 +216,18 @@ export function AdminApplicationsView({
                 Documents
               </h3>
               <div className="mt-3 flex flex-wrap gap-3">
-                <a
-                  href={selected.cv_url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-10 items-center rounded-full bg-apple-fill px-5 text-sm font-medium text-apple-label transition-colors hover:bg-[#d9d9de]"
-                >
-                  Open CV
-                </a>
+                {selected.cv_url ? (
+                  <a
+                    href={selected.cv_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-10 items-center rounded-full bg-apple-fill px-5 text-sm font-medium text-apple-label transition-colors hover:bg-[#d9d9de]"
+                  >
+                    Open CV
+                  </a>
+                ) : (
+                  <p className="text-[15px] text-apple-secondary">CV not provided</p>
+                )}
                 <a
                   href={selected.writing_sample_url}
                   target="_blank"

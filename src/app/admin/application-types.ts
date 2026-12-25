@@ -9,8 +9,8 @@ export type InternshipApplication = {
   course_year: string;
   availability_period: string;
   availability_preference: string;
-  cover_letter: string;
-  cv_url: string;
+  cover_letter: string | null;
+  cv_url: string | null;
   writing_sample_url: string;
   status: string;
 };

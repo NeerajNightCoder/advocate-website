@@ -36,8 +36,9 @@ function readFile(formData: FormData, name: string): File | null {
 
 function validateFile(
   file: File | null,
+  isRequired: boolean,
 ): FieldErrorCode | null {
-  if (!file) return "required";
+  if (!file) return isRequired ? "required" : null;
   if (file.size > MAX_FILE_SIZE) return "fileTooLarge";
   if (!ALLOWED_FILE_TYPES[file.type]) return "fileTypeInvalid";
   return null;
@@ -114,7 +115,10 @@ export async function submitInternshipApplication(
   requireField("college", values.college, 300);
   requireField("courseYear", values.courseYear, 200);
   requireField("availabilityPeriod", values.availabilityPeriod, 200);
-  requireField("coverLetter", values.coverLetter, 5000);
+
+  if (values.coverLetter.length > 5000) {
+    fieldErrors.coverLetter = "tooLong";
+  }
 
   if (!values.email) {
     fieldErrors.email = "required";
@@ -144,10 +148,10 @@ export async function submitInternshipApplication(
       : "required";
   }
 
-  const cvError = validateFile(cvFile);
+  const cvError = validateFile(cvFile, false);
   if (cvError) fieldErrors.cvFile = cvError;
 
-  const writingSampleError = validateFile(writingSampleFile);
+  const writingSampleError = validateFile(writingSampleFile, true);
   if (writingSampleError) {
     fieldErrors.writingSampleFile = writingSampleError;
   }
@@ -161,11 +165,13 @@ export async function submitInternshipApplication(
     const nameSlug = slugifyName(values.fullName);
     const fileHash = crypto.randomUUID().replaceAll("-", "").slice(0, 12);
 
-    const cvUrl = await uploadDocument(
-      supabase,
-      cvFile as File,
-      `${nameSlug}-cv-${fileHash}`,
-    );
+    const cvUrl = cvFile
+      ? await uploadDocument(
+          supabase,
+          cvFile,
+          `${nameSlug}-cv-${fileHash}`,
+        )
+      : null;
     const writingSampleUrl = await uploadDocument(
       supabase,
       writingSampleFile as File,
@@ -181,7 +187,7 @@ export async function submitInternshipApplication(
       course_year: values.courseYear,
       availability_period: values.availabilityPeriod,
       availability_preference: values.availabilityPreference,
-      cover_letter: values.coverLetter,
+      cover_letter: values.coverLetter || null,
       cv_url: cvUrl,
       writing_sample_url: writingSampleUrl,
     });

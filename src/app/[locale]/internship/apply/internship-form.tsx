@@ -230,12 +230,11 @@ export function InternshipForm() {
 
         <div className="md:col-span-2">
           <label htmlFor="coverLetter" className={labelClass}>
-            {t("form.coverLetter")} *
+            {t("form.coverLetter")}
           </label>
           <textarea
             id="coverLetter"
             name="coverLetter"
-            required
             maxLength={5000}
             rows={6}
             className={inputClass}
@@ -251,7 +250,7 @@ export function InternshipForm() {
       <div className="space-y-5">
         <div>
           <label htmlFor="cvFile" className={labelClass}>
-            {t("form.cvFile")} *
+            {t("form.cvFile")}
           </label>
           <p className="mt-1 text-[13px] leading-relaxed text-apple-tertiary">
             {t("form.cvFileHint")}
@@ -260,7 +259,6 @@ export function InternshipForm() {
             id="cvFile"
             name="cvFile"
             type="file"
-            required
             accept={acceptedFileTypes}
             className={fileInputClass}
             aria-invalid={Boolean(errorMessage("cvFile"))}
