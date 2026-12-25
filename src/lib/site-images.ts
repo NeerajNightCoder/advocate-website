@@ -7,6 +7,7 @@ export type SiteImageKey =
   | "practiceConstitutional"
   | "practiceCivil"
   | "practiceCriminal"
+  | "practiceVigilanceCyber"
   | "contactOffice"
   | "womenConversation"
   | "womenProfessional"
@@ -61,6 +62,11 @@ export const siteImages: Record<
     src: "/images/practice-criminal.jpg",
     width: 1200,
     height: 900,
+  },
+  practiceVigilanceCyber: {
+    src: "/images/practice-vigilance-cyber.jpg",
+    width: 1152,
+    height: 864,
   },
   contactOffice: {
     src: "/images/contact-office.jpg",
@@ -127,7 +133,7 @@ export type PracticeAreaKey = (typeof practiceAreaKeys)[number];
 
 export const practiceAreaImageKeys: Record<PracticeAreaKey, SiteImageKey> = {
   criminal: "practiceCriminal",
-  vigilanceCyber: "practiceCriminal",
+  vigilanceCyber: "practiceVigilanceCyber",
   matrimonial: "practiceCivil",
   civil: "practiceCivil",
   service: "practiceLibrary",
@@ -139,10 +145,11 @@ export const practiceAreaImageAltKeys: Record<
   | "practiceConstitutional"
   | "practiceCivil"
   | "practiceCriminal"
+  | "practiceVigilanceCyber"
   | "practiceLibrary"
 > = {
   criminal: "practiceCriminal",
-  vigilanceCyber: "practiceCriminal",
+  vigilanceCyber: "practiceVigilanceCyber",
   matrimonial: "practiceCivil",
   civil: "practiceCivil",
   service: "practiceLibrary",
