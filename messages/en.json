@@ -198,8 +198,8 @@
       "preferenceFullTime": "Full-time",
       "preferencePartTime": "Part-time",
       "preferenceFlexible": "Flexible",
-      "coverLetter": "Cover letter",
-      "cvFile": "CV",
+      "coverLetter": "Cover letter (optional)",
+      "cvFile": "CV (optional)",
       "cvFileHint": "Upload your curriculum vitae as a PDF, DOC, or DOCX file (max 10 MB).",
       "writingSampleFile": "Writing sample",
       "writingSampleFileHint": "Upload a short legal writing sample as a PDF, DOC, or DOCX file (max 10 MB).",
@@ -232,7 +232,26 @@
     "mapHeading": "Location",
     "mapLink": "Open in Google Maps",
     "mapNote": "Map link opens in a new tab. Confirm the published address before visiting.",
-    "formNotice": "If a contact form is added later, it should state that submission does not establish representation and should not be used for urgent or confidential material without a secure process."
+    "formNotice": "Submitting this form does not create a lawyer–client relationship. Do not send confidential or urgent material through this form.",
+    "form": {
+      "heading": "Send a query",
+      "intro": "Share your name, contact detail, and query. The chambers will review the request.",
+      "requiredHint": "Fields marked * are required.",
+      "fullName": "Name",
+      "contactDetail": "Contact detail / WhatsApp",
+      "query": "Query",
+      "submit": "Submit query",
+      "submitting": "Submitting...",
+      "successTitle": "Query submitted",
+      "successBody": "Thank you. The chambers have received your query. Sending a message does not create a lawyer–client relationship.",
+      "sendAnother": "Send another query",
+      "errorBanner": "We could not submit your query right now. Please try again or use the published contact details.",
+      "errors": {
+        "required": "This field is required.",
+        "invalidContact": "Enter a valid phone or WhatsApp number.",
+        "tooLong": "This response is too long."
+      }
+    }
   },
   "privacy": {
     "title": "Privacy",
@@ -240,7 +259,7 @@
     "sections": [
       {
         "heading": "Information we may collect",
-        "body": "Technical logs (such as browser type and approximate access time) may be processed by the hosting provider. If you email or call using the details on this site, you choose what information to share."
+        "body": "Technical logs (such as browser type and approximate access time) may be processed by the hosting provider. If you use the contact form, internship form, email, or telephone details on this site, you choose what information to share."
       },
       {
         "heading": "Use of information",

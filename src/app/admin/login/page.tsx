@@ -33,7 +33,7 @@ export default async function AdminLoginPage() {
           Sign in
         </h1>
         <p className="mt-2 text-sm leading-relaxed text-apple-secondary">
-          Use your admin account to review internship applications.
+          Use your admin account to review internship applications and contact requests.
         </p>
         <AdminLoginForm />
       </div>

@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import "../globals.css";
 
 export const metadata: Metadata = {
-  title: "Admin · Internship Applications",
+  title: "Admin · Requests",
   robots: { index: false, follow: false },
 };
 

@@ -4,6 +4,7 @@ import { ScrollParallaxFrame } from "@/components/motion/scroll-parallax-frame";
 import { SiteImage } from "@/components/ui/site-image";
 import { Section } from "@/components/ui/section";
 import { getAdvocateDisplayName, siteConfig } from "@/lib/site-config";
+import { ContactForm } from "./contact-form";
 
 type ContactPageProps = PageProps<"/[locale]/contact">;
 
@@ -97,6 +98,18 @@ export default async function ContactPage({ params }: ContactPageProps) {
       </MotionSection>
 
       <MotionSection revealDelay={0.05}>
+        <div className="mx-auto max-w-2xl rounded-3xl bg-apple-bg p-6 ring-1 ring-black/5 md:p-10">
+          <h2 className="apple-subhead text-center">{t("form.heading")}</h2>
+          <p className="mx-auto mt-3 max-w-xl text-center text-[15px] leading-relaxed text-apple-secondary">
+            {t("form.intro")}
+          </p>
+          <div className="mt-8">
+            <ContactForm />
+          </div>
+        </div>
+      </MotionSection>
+
+      <MotionSection tone="muted" revealDelay={0.06}>
         <div className="grid items-center gap-10 md:grid-cols-2 md:gap-14">
           <ScrollParallaxFrame className="mx-auto aspect-square w-full max-w-md rounded-3xl bg-apple-muted ring-1 ring-black/5">
             <SiteImage
@@ -125,7 +138,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
         </div>
       </MotionSection>
 
-      <MotionSection tone="muted" revealDelay={0.08}>
+      <MotionSection revealDelay={0.08}>
         <p className="mx-auto max-w-3xl text-center text-[13px] leading-relaxed text-apple-tertiary">
           {t("formNotice")}
         </p>

@@ -5,8 +5,9 @@ import {
   isAdminUser,
 } from "@/lib/supabase/auth-server";
 import { signOutAdmin } from "./actions";
+import { AdminDashboard } from "./admin-dashboard";
 import type { InternshipApplication } from "./application-types";
-import { AdminApplicationsView } from "./applications-view";
+import type { ContactInquiry } from "./contact-inquiry-types";
 import { AdminConfigError } from "./config-error";
 
 export const instant = false;
@@ -30,12 +31,22 @@ export default async function AdminPage() {
     redirect("/admin/login");
   }
 
-  const { data, error } = await supabase
-    .from("internship_applications")
-    .select("*")
-    .order("created_at", { ascending: false });
+  const [
+    { data: applicationData, error: applicationsError },
+    { data: inquiryData, error: inquiriesError },
+  ] = await Promise.all([
+    supabase
+      .from("internship_applications")
+      .select("*")
+      .order("created_at", { ascending: false }),
+    supabase
+      .from("contact_inquiries")
+      .select("*")
+      .order("created_at", { ascending: false }),
+  ]);
 
-  const applications = (data ?? []) as InternshipApplication[];
+  const applications = (applicationData ?? []) as InternshipApplication[];
+  const inquiries = (inquiryData ?? []) as ContactInquiry[];
 
   return (
     <div className="min-h-screen bg-apple-muted">
@@ -46,7 +57,7 @@ export default async function AdminPage() {
               Chambers admin
             </p>
             <h1 className="text-xl font-semibold tracking-tight text-apple-label">
-              Internship applications
+              Requests
             </h1>
           </div>
           <form action={signOutAdmin} className="flex items-center gap-3">
@@ -64,16 +75,12 @@ export default async function AdminPage() {
       </header>
 
       <main className="mx-auto max-w-6xl px-5 py-6 md:px-8 md:py-8">
-        {error ? (
-          <p
-            role="alert"
-            className="rounded-2xl border border-red-200 bg-red-50 px-5 py-4 text-sm text-red-700"
-          >
-            Could not load applications right now. Please refresh and try again.
-          </p>
-        ) : (
-          <AdminApplicationsView applications={applications} />
-        )}
+        <AdminDashboard
+          applications={applications}
+          inquiries={inquiries}
+          applicationsError={Boolean(applicationsError)}
+          inquiriesError={Boolean(inquiriesError)}
+        />
       </main>
     </div>
   );
