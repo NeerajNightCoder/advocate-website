@@ -14,7 +14,7 @@ const labelClass = "block text-[13px] font-medium text-apple-label";
 const errorMessages: Record<AdminLoginError, string> = {
   required: "Enter your email and password.",
   invalid: "Incorrect email or password.",
-  not_admin: "This account does not have admin access.",
+  rate_limited: "Too many sign-in attempts. Please wait and try again.",
 };
 
 export function AdminLoginForm() {
@@ -34,6 +34,7 @@ export function AdminLoginForm() {
           name="email"
           type="email"
           required
+          maxLength={320}
           autoComplete="email"
           className={inputClass}
         />
@@ -48,6 +49,7 @@ export function AdminLoginForm() {
           name="password"
           type="password"
           required
+          maxLength={256}
           autoComplete="current-password"
           className={inputClass}
         />

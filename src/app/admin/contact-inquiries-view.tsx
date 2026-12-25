@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { getSafeTelHref } from "@/lib/security/safe-url";
 import type { ContactInquiry } from "./contact-inquiry-types";
 
 const statusStyles: Record<string, string> = {
@@ -20,11 +21,6 @@ function formatDate(value: string) {
   }).format(new Date(value));
 }
 
-function contactHref(value: string): string {
-  const digits = value.replace(/[^\d+]/g, "");
-  return digits ? `tel:${digits}` : `tel:${value}`;
-}
-
 export function AdminContactInquiriesView({
   inquiries,
 }: {
@@ -33,6 +29,9 @@ export function AdminContactInquiriesView({
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const selected =
     inquiries.find((inquiry) => inquiry.id === selectedId) ?? null;
+  const contactHref = selected
+    ? getSafeTelHref(selected.contact_detail)
+    : null;
 
   if (inquiries.length === 0) {
     return (
@@ -141,12 +140,16 @@ export function AdminContactInquiriesView({
                   Contact detail / WhatsApp
                 </dt>
                 <dd className="mt-1 text-[15px] leading-relaxed">
-                  <a
-                    href={contactHref(selected.contact_detail)}
-                    className="text-apple-link hover:underline"
-                  >
-                    {selected.contact_detail}
-                  </a>
+                  {contactHref ? (
+                    <a
+                      href={contactHref}
+                      className="text-apple-link hover:underline"
+                    >
+                      {selected.contact_detail}
+                    </a>
+                  ) : (
+                    selected.contact_detail
+                  )}
                 </dd>
               </div>
             </dl>

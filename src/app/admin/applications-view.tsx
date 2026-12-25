@@ -1,6 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import {
+  getSafeMailtoHref,
+  getSafeSupabaseDocumentHref,
+  getSafeTelHref,
+} from "@/lib/security/safe-url";
 import type { InternshipApplication } from "./application-types";
 
 const statusStyles: Record<string, string> = {
@@ -29,6 +34,14 @@ export function AdminApplicationsView({
   const selected =
     applications.find((application) => application.id === selectedId) ??
     null;
+  const mailtoHref = selected ? getSafeMailtoHref(selected.email) : null;
+  const telHref = selected ? getSafeTelHref(selected.phone) : null;
+  const cvHref = selected?.cv_url
+    ? getSafeSupabaseDocumentHref(selected.cv_url)
+    : null;
+  const writingSampleHref = selected?.writing_sample_url
+    ? getSafeSupabaseDocumentHref(selected.writing_sample_url)
+    : null;
 
   if (applications.length === 0) {
     return (
@@ -139,12 +152,16 @@ export function AdminApplicationsView({
                   Email
                 </dt>
                 <dd className="mt-1 break-all text-[15px] leading-relaxed">
-                  <a
-                    href={`mailto:${selected.email}`}
-                    className="text-apple-link hover:underline"
-                  >
-                    {selected.email}
-                  </a>
+                  {mailtoHref ? (
+                    <a
+                      href={mailtoHref}
+                      className="text-apple-link hover:underline"
+                    >
+                      {selected.email}
+                    </a>
+                  ) : (
+                    selected.email
+                  )}
                 </dd>
               </div>
               <div>
@@ -152,12 +169,16 @@ export function AdminApplicationsView({
                   Phone
                 </dt>
                 <dd className="mt-1 text-[15px] leading-relaxed">
-                  <a
-                    href={`tel:${selected.phone}`}
-                    className="text-apple-link hover:underline"
-                  >
-                    {selected.phone}
-                  </a>
+                  {telHref ? (
+                    <a
+                      href={telHref}
+                      className="text-apple-link hover:underline"
+                    >
+                      {selected.phone}
+                    </a>
+                  ) : (
+                    selected.phone
+                  )}
                 </dd>
               </div>
               <div>
@@ -216,9 +237,9 @@ export function AdminApplicationsView({
                 Documents
               </h3>
               <div className="mt-3 flex flex-wrap gap-3">
-                {selected.cv_url ? (
+                {cvHref ? (
                   <a
-                    href={selected.cv_url}
+                    href={cvHref}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex min-h-10 items-center rounded-full bg-apple-fill px-5 text-sm font-medium text-apple-label transition-colors hover:bg-[#d9d9de]"
@@ -226,16 +247,24 @@ export function AdminApplicationsView({
                     Open CV
                   </a>
                 ) : (
-                  <p className="text-[15px] text-apple-secondary">CV not provided</p>
+                  <p className="text-[15px] text-apple-secondary">
+                    {selected.cv_url ? "CV unavailable" : "CV not provided"}
+                  </p>
                 )}
-                <a
-                  href={selected.writing_sample_url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-10 items-center rounded-full bg-apple-fill px-5 text-sm font-medium text-apple-label transition-colors hover:bg-[#d9d9de]"
-                >
-                  Open writing sample
-                </a>
+                {writingSampleHref ? (
+                  <a
+                    href={writingSampleHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-10 items-center rounded-full bg-apple-fill px-5 text-sm font-medium text-apple-label transition-colors hover:bg-[#d9d9de]"
+                  >
+                    Open writing sample
+                  </a>
+                ) : (
+                  <p className="text-[15px] text-apple-secondary">
+                    Writing sample unavailable
+                  </p>
+                )}
               </div>
             </div>
           </article>

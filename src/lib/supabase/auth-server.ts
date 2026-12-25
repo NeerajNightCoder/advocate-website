@@ -1,6 +1,10 @@
+import "server-only";
+
 import { createServerClient } from "@supabase/ssr";
-import type { User } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
+import { AUTH_COOKIE_OPTIONS } from "./cookie-options";
+
+export { isAdminUser } from "./admin-role";
 
 export function hasSupabaseConfig(): boolean {
   return Boolean(
@@ -19,6 +23,7 @@ export async function createSupabaseAuthServerClient() {
   }
 
   return createServerClient(url, key, {
+    cookieOptions: AUTH_COOKIE_OPTIONS,
     cookies: {
       getAll() {
         return cookieStore.getAll();
@@ -32,8 +37,4 @@ export async function createSupabaseAuthServerClient() {
       },
     },
   });
-}
-
-export function isAdminUser(user: User | null | undefined): boolean {
-  return user?.app_metadata?.role === "admin";
 }

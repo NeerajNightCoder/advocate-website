@@ -1,5 +1,9 @@
 import { redirect } from "next/navigation";
 import {
+  createInternshipDocumentSignedUrl,
+  INTERNSHIP_DOCUMENTS_BUCKET,
+} from "@/lib/supabase/documents";
+import {
   createSupabaseAuthServerClient,
   hasSupabaseConfig,
   isAdminUser,
@@ -45,7 +49,29 @@ export default async function AdminPage() {
       .order("created_at", { ascending: false }),
   ]);
 
-  const applications = (applicationData ?? []) as InternshipApplication[];
+  const applications = await Promise.all(
+    ((applicationData ?? []) as InternshipApplication[]).map(
+      async (application) => ({
+        ...application,
+        cv_url:
+          (await createInternshipDocumentSignedUrl(
+            (path, expiresIn) =>
+              supabase.storage
+                .from(INTERNSHIP_DOCUMENTS_BUCKET)
+                .createSignedUrl(path, expiresIn),
+            application.cv_url,
+          )) ?? application.cv_url,
+        writing_sample_url:
+          (await createInternshipDocumentSignedUrl(
+            (path, expiresIn) =>
+              supabase.storage
+                .from(INTERNSHIP_DOCUMENTS_BUCKET)
+                .createSignedUrl(path, expiresIn),
+            application.writing_sample_url,
+          )) ?? application.writing_sample_url,
+      }),
+    ),
+  );
   const inquiries = (inquiryData ?? []) as ContactInquiry[];
 
   return (

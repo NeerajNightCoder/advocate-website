@@ -17,7 +17,7 @@ export type ContactFormState =
   | {
       status: "error";
       fieldErrors: Partial<Record<ContactField, ContactFieldErrorCode>>;
-      formError?: "server";
+      formError?: "server" | "rateLimited";
       values: ContactFormValues;
     };
 

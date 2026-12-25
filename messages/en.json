@@ -209,6 +209,7 @@
       "successBody": "Thank you for your interest in the chambers' internship. Only shortlisted applicants will be contacted.",
       "successLink": "Return to Internship",
       "errorBanner": "We could not submit your application right now. Please try again or email your application.",
+      "rateLimitedBanner": "Too many applications were sent from this connection. Please wait and try again.",
       "errors": {
         "required": "This field is required.",
         "invalidEmail": "Enter a valid email address.",
@@ -246,6 +247,7 @@
       "successBody": "Thank you. The chambers have received your query. Sending a message does not create a lawyer–client relationship.",
       "sendAnother": "Send another query",
       "errorBanner": "We could not submit your query right now. Please try again or use the published contact details.",
+      "rateLimitedBanner": "Too many queries were sent from this connection. Please wait and try again.",
       "errors": {
         "required": "This field is required.",
         "invalidContact": "Enter a valid phone or WhatsApp number.",

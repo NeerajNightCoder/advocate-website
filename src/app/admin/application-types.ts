@@ -11,6 +11,6 @@ export type InternshipApplication = {
   availability_preference: string;
   cover_letter: string | null;
   cv_url: string | null;
-  writing_sample_url: string;
+  writing_sample_url: string | null;
   status: string;
 };

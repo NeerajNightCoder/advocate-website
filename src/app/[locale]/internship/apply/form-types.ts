@@ -26,7 +26,7 @@ export type InternshipFormState =
   | {
       status: "error";
       fieldErrors: Partial<Record<InternshipField, FieldErrorCode>>;
-      formError?: "server";
+      formError?: "server" | "rateLimited";
     };
 
 export const initialInternshipFormState: InternshipFormState = {

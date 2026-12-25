@@ -1,4 +1,4 @@
-export type AdminLoginError = "required" | "invalid" | "not_admin";
+export type AdminLoginError = "required" | "invalid" | "rate_limited";
 
 export type AdminLoginState = { error: AdminLoginError | null };
 

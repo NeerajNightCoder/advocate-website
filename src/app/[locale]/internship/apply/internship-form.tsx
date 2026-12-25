@@ -58,12 +58,14 @@ export function InternshipForm() {
     <form action={formAction} className="space-y-6">
       <p className="text-[13px] text-apple-tertiary">{t("form.requiredHint")}</p>
 
-      {state.status === "error" && state.formError === "server" ? (
+      {state.status === "error" && state.formError ? (
         <p
           role="alert"
           className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-[14px] leading-relaxed text-red-700"
         >
-          {t("form.errorBanner")}
+          {state.formError === "rateLimited"
+            ? t("form.rateLimitedBanner")
+            : t("form.errorBanner")}
         </p>
       ) : null}
 
