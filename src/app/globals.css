@@ -93,3 +93,29 @@ html.lenis.lenis-smooth [data-lenis-prevent] {
     @apply text-[17px] leading-[1.47] text-apple-secondary md:text-[19px] md:leading-[1.42];
   }
 }
+
+/* Even line endings for public reading copy */
+main p,
+main address,
+main ul.list-disc li,
+footer p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+.text-center p,
+.text-center address,
+.text-center ul.list-disc li {
+  text-align: center;
+}
+
+@media (width >= 48rem) {
+  .md\:text-left p,
+  .md\:text-left address,
+  .md\:text-left ul.list-disc li {
+    text-align: justify;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+  }
+}

@@ -7,33 +7,13 @@ import { PracticeAreasListMotion } from "@/components/motion/practice-areas-list
 import { ScrollParallaxFrame } from "@/components/motion/scroll-parallax-frame";
 import { SiteImage } from "@/components/ui/site-image";
 import { Section } from "@/components/ui/section";
-import { practiceAreaImageKeys } from "@/lib/site-images";
+import {
+  practiceAreaImageAltKeys,
+  practiceAreaImageKeys,
+  practiceAreaKeys,
+} from "@/lib/site-images";
 
 type PracticePageProps = PageProps<"/[locale]/practice-areas">;
-
-const areaKeys = [
-  "criminal",
-  "vigilanceCyber",
-  "matrimonial",
-  "civil",
-  "service",
-  "constitutional",
-] as const;
-
-const imageAltKeys: Record<
-  (typeof areaKeys)[number],
-  | "practiceConstitutional"
-  | "practiceCivil"
-  | "practiceCriminal"
-  | "practiceLibrary"
-> = {
-  criminal: "practiceCriminal",
-  vigilanceCyber: "practiceCriminal",
-  matrimonial: "practiceCivil",
-  civil: "practiceCivil",
-  service: "practiceLibrary",
-  constitutional: "practiceConstitutional",
-};
 
 export async function generateMetadata({ params }: PracticePageProps) {
   const { locale } = await params;
@@ -47,13 +27,13 @@ export default async function PracticeAreasPage({ params }: PracticePageProps) {
   const t = await getTranslations("practice");
   const images = await getTranslations("images");
 
-  const items = areaKeys.map((key, index) => ({
+  const items = practiceAreaKeys.map((key, index) => ({
     key,
     indexLabel: String(index + 1).padStart(2, "0"),
     title: t(`areas.${key}.title`),
     body: t(`areas.${key}.body`),
     imageKey: practiceAreaImageKeys[key],
-    imageAlt: images(imageAltKeys[key]),
+    imageAlt: images(practiceAreaImageAltKeys[key]),
   }));
 
   return (

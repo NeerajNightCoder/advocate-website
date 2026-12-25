@@ -18,7 +18,7 @@ type PracticePreviewMotionProps = {
 
 export function PracticePreviewMotion({ cards }: PracticePreviewMotionProps) {
   return (
-    <ul className="mt-12 grid gap-4 md:grid-cols-3">
+    <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {cards.map((card, index) => (
         <li key={card.key}>
           <ScrollReveal delay={index * 0.07}>

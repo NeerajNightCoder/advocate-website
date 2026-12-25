@@ -8,7 +8,11 @@ import { SiteImage } from "@/components/ui/site-image";
 import { ButtonLink } from "@/components/ui/button-link";
 import { TextLink } from "@/components/ui/text-link";
 import { getAdvocateDisplayName, siteConfig } from "@/lib/site-config";
-import { practiceCardImageKeys } from "@/lib/site-images";
+import {
+  practiceAreaImageAltKeys,
+  practiceAreaImageKeys,
+  practiceAreaKeys,
+} from "@/lib/site-images";
 
 type HomePageProps = PageProps<"/[locale]">;
 
@@ -22,24 +26,12 @@ export default async function HomePage({ params }: HomePageProps) {
   const images = await getTranslations("images");
   const advocateName = getAdvocateDisplayName(locale);
 
-  const practicePreviewKeys = [
-    "criminal",
-    "civil",
-    "constitutional",
-  ] as const;
-
-  const practiceCards = practicePreviewKeys.map((key) => ({
+  const practiceCards = practiceAreaKeys.map((key) => ({
     key,
     title: practice(`areas.${key}.title`),
     body: practice(`areas.${key}.body`),
-    imageKey: practiceCardImageKeys[key],
-    imageAlt: images(
-      key === "constitutional"
-        ? "practiceConstitutional"
-        : key === "civil"
-          ? "practiceCivil"
-          : "practiceCriminal",
-    ),
+    imageKey: practiceAreaImageKeys[key],
+    imageAlt: images(practiceAreaImageAltKeys[key]),
   }));
 
   return (
@@ -66,11 +58,19 @@ export default async function HomePage({ params }: HomePageProps) {
               </div>
             </div>
           }
-          image={
+          portrait={
+            <SiteImage
+              imageKey="profileSectionPortrait"
+              alt={images("profileSectionPortrait")}
+              priority
+              fill
+              sizes="(max-width: 768px) 80vw, 384px"
+            />
+          }
+          courtImage={
             <SiteImage
               imageKey="hero"
               alt={images("hero")}
-              priority
               fill
               sizes="(max-width: 1080px) 100vw, 1080px"
             />
@@ -129,29 +129,29 @@ export default async function HomePage({ params }: HomePageProps) {
               <TextLink href="/contact">{home("womenCta")}</TextLink>
             </p>
           </div>
-          <div className="grid grid-cols-2 gap-3">
-            <ScrollParallaxFrame className="col-span-2 aspect-[16/10] rounded-3xl bg-apple-fill ring-1 ring-black/5">
+          <div className="grid gap-3">
+            <ScrollParallaxFrame className="aspect-[16/9] rounded-3xl bg-apple-fill ring-1 ring-black/5">
               <SiteImage
-                imageKey="womenConversation"
-                alt={images("womenConversation")}
+                imageKey="forWomenIllustration"
+                alt={images("forWomenIllustration")}
                 fill
                 sizes="(max-width: 768px) 100vw, 480px"
               />
             </ScrollParallaxFrame>
-            <div className="relative aspect-square overflow-hidden rounded-3xl bg-apple-fill ring-1 ring-black/5">
+            <ScrollParallaxFrame className="aspect-[16/9] rounded-3xl bg-apple-fill ring-1 ring-black/5">
               <SiteImage
-                imageKey="womenProfessional"
-                alt={images("womenProfessional")}
+                imageKey="forWomenMatters"
+                alt={images("forWomenMatters")}
                 fill
-                sizes="(max-width: 768px) 50vw, 240px"
+                sizes="(max-width: 768px) 100vw, 480px"
               />
-            </div>
-            <div className="relative aspect-square overflow-hidden rounded-3xl bg-apple-fill ring-1 ring-black/5">
+            </ScrollParallaxFrame>
+            <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-apple-fill ring-1 ring-black/5">
               <SiteImage
-                imageKey="womenPortrait"
-                alt={images("womenPortrait")}
+                imageKey="forWomenDesk"
+                alt={images("forWomenDesk")}
                 fill
-                sizes="(max-width: 768px) 50vw, 240px"
+                sizes="(max-width: 768px) 100vw, 480px"
               />
             </div>
           </div>

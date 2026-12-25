@@ -114,23 +114,32 @@ export const siteImages: Record<
   },
 };
 
-export const practiceCardImageKeys: Record<
-  "constitutional" | "civil" | "criminal",
-  SiteImageKey
-> = {
-  constitutional: "practiceConstitutional",
-  civil: "practiceCivil",
+export const practiceAreaKeys = [
+  "criminal",
+  "vigilanceCyber",
+  "matrimonial",
+  "civil",
+  "service",
+  "constitutional",
+] as const;
+
+export type PracticeAreaKey = (typeof practiceAreaKeys)[number];
+
+export const practiceAreaImageKeys: Record<PracticeAreaKey, SiteImageKey> = {
   criminal: "practiceCriminal",
+  vigilanceCyber: "practiceCriminal",
+  matrimonial: "practiceCivil",
+  civil: "practiceCivil",
+  service: "practiceLibrary",
+  constitutional: "practiceConstitutional",
 };
 
-export const practiceAreaImageKeys: Record<
-  | "criminal"
-  | "vigilanceCyber"
-  | "matrimonial"
-  | "civil"
-  | "service"
-  | "constitutional",
-  SiteImageKey
+export const practiceAreaImageAltKeys: Record<
+  PracticeAreaKey,
+  | "practiceConstitutional"
+  | "practiceCivil"
+  | "practiceCriminal"
+  | "practiceLibrary"
 > = {
   criminal: "practiceCriminal",
   vigilanceCyber: "practiceCriminal",
