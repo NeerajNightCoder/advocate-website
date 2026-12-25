@@ -271,7 +271,7 @@ export function InternshipForm() {
 
         <div>
           <label htmlFor="writingSampleFile" className={labelClass}>
-            {t("form.writingSampleFile")} *
+            {t("form.writingSampleFile")}
           </label>
           <p className="mt-1 text-[13px] leading-relaxed text-apple-tertiary">
             {t("form.writingSampleFileHint")}
@@ -280,7 +280,6 @@ export function InternshipForm() {
             id="writingSampleFile"
             name="writingSampleFile"
             type="file"
-            required
             accept={acceptedFileTypes}
             className={fileInputClass}
             aria-invalid={Boolean(errorMessage("writingSampleFile"))}

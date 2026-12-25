@@ -262,7 +262,9 @@ export function AdminApplicationsView({
                   </a>
                 ) : (
                   <p className="text-[15px] text-apple-secondary">
-                    Writing sample unavailable
+                    {selected.writing_sample_url
+                      ? "Writing sample unavailable"
+                      : "Writing sample not provided"}
                   </p>
                 )}
               </div>

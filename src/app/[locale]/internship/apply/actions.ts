@@ -187,7 +187,7 @@ export async function submitInternshipApplication(
   const cvValidation = await validateFile(cvFile, false);
   if (cvValidation.error) fieldErrors.cvFile = cvValidation.error;
 
-  const writingSampleValidation = await validateFile(writingSampleFile, true);
+  const writingSampleValidation = await validateFile(writingSampleFile, false);
   if (writingSampleValidation.error) {
     fieldErrors.writingSampleFile = writingSampleValidation.error;
   }
@@ -227,12 +227,15 @@ export async function submitInternshipApplication(
             `${fileId}-cv`,
           )
         : null;
-    const writingSampleUrl = await uploadDocument(
-      supabase,
-      writingSampleValidation.bytes as Uint8Array,
-      writingSampleValidation.extension as "pdf" | "doc" | "docx",
-      `${fileId}-writing`,
-    );
+    const writingSampleUrl =
+      writingSampleValidation.bytes && writingSampleValidation.extension
+        ? await uploadDocument(
+            supabase,
+            writingSampleValidation.bytes,
+            writingSampleValidation.extension,
+            `${fileId}-writing`,
+          )
+        : null;
 
     const { error } = await supabase.from("internship_applications").insert({
       full_name: parsed.data.fullName,

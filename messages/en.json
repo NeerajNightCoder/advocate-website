@@ -180,7 +180,7 @@
   },
   "internshipApplication": {
     "title": "Internship application",
-    "intro": "Share your details and upload your CV and writing sample. Only shortlisted applicants will be contacted.",
+    "intro": "Share your details. CV and writing sample are optional. Only shortlisted applicants will be contacted.",
     "backLink": "Back to internship",
     "form": {
       "requiredHint": "Fields marked * are required.",
@@ -201,7 +201,7 @@
       "coverLetter": "Cover letter (optional)",
       "cvFile": "CV (optional)",
       "cvFileHint": "Upload your curriculum vitae as a PDF, DOC, or DOCX file (max 10 MB).",
-      "writingSampleFile": "Writing sample",
+      "writingSampleFile": "Writing sample (optional)",
       "writingSampleFileHint": "Upload a short legal writing sample as a PDF, DOC, or DOCX file (max 10 MB).",
       "submit": "Submit application",
       "submitting": "Submitting...",
